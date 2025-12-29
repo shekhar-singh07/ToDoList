@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family:poppins, sans-serif;
+    background: black;
+}
+.card{
+    width: 90%;
+    max-width: 600px;
+    background-color: whitesmoke;
+    margin: 150px auto;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+.head{
+    /* background-color: beige; */
+    /* border: solid black 2px; */
+    border-radius: 25px;
+    padding: 20px 15px;
+    color : black;
+    text-align: center;
+    margin: 10px 50px;
+}
+.head h1{
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+.tasks{
+    padding: 20px;
+}
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+#addTaskBtn, #clearCompletedBtn{
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: black       2px solid;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.dashboard{
+    /* margin: 15px 20px; */
+    background-color: white;
+    margin-top: 2px;
+    width: 100%;
+    padding: 5px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border-bottom: black solid 2px; */
+    /* border-radius: 10px; */
+}
+.taskactions{
+    display: flex;
+
+    gap: 4px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    /* max-width: 270px; */
+    height: auto;
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 15px 90px;
+    color: black;
+    text-align: center;
+    padding: 15px 10px;
+    /* border: solid black 2px; */
+    border-radius:15px ;
+}
+.button1,.button2{
+    /* margin-left:100px;    */
+    padding: 3px 8px;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(255, 64, 64);
+    color: black;
+    font-weight: 600;
+}
+.button1{
+    background-color: yellowgreen;
+    width: 90px;
+}
+
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.taskactions{
+    display: flex;
+    gap:10px;
+    margin-left: auto;
+}
+
+#taskList{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    list-style: none;
+    padding:0;
+}
+.completed-task .button1{
+    background-color: green;
+    width: 90px;
+}
